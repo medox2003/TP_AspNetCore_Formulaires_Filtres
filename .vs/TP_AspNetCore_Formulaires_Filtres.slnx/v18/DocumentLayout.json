@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_tps.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_tps.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\filters\\loggingfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\filters\\themefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\filters\\themefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\services\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\services\\iloggerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\models\\logentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\models\\logentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|c:\\users\\legion\\source\\repos\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_tps.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4523622F-6C2B-4AF4-8161-6A27B79A835B}|TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres.csproj|solutionrelative:tp_aspnetcore_formulaires_filtres\\tp_aspnetcore_tps.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\.gitignore",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\.gitignore",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\.gitignore",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\.gitignore",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-14T01:05:32.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T00:10:50.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAADMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T22:12:22.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T22:11:49.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T22:15:53.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TP_AspNetCore_TPs.csproj",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_TPs.csproj",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_TPs.csproj",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_TPs.csproj",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_TPs.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T00:24:02.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Program.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Program.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Program.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwCcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:09:00.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoggingFilter.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Filters\\LoggingFilter.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Filters\\LoggingFilter.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Filters\\LoggingFilter.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Filters\\LoggingFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:07:14.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthFilter.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Filters\\AuthFilter.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Filters\\AuthFilter.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Filters\\AuthFilter.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Filters\\AuthFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:06:36.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Models\\Product.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:10:18.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:13:46.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ThemeFilter.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Filters\\ThemeFilter.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Filters\\ThemeFilter.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Filters\\ThemeFilter.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Filters\\ThemeFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:06:54.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T00:48:13.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\appsettings.json",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\appsettings.json",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\appsettings.json",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T23:31:15.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ILoggerService.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Services\\ILoggerService.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Services\\ILoggerService.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Services\\ILoggerService.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Services\\ILoggerService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:05:36.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LogEntry.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Models\\LogEntry.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Models\\LogEntry.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Models\\LogEntry.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Models\\LogEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T22:03:36.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T00:42:42.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T00:42:23.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TP_AspNetCore_TPs.csproj",
+              "DocumentMoniker": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_TPs.csproj",
+              "RelativeDocumentMoniker": "TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_TPs.csproj",
+              "ToolTip": "C:\\Users\\LEGION\\source\\repos\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_TPs.csproj",
+              "RelativeToolTip": "TP_AspNetCore_Formulaires_Filtres\\TP_AspNetCore_TPs.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T00:06:04.969Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

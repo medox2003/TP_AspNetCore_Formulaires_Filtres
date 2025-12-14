@@ -1,0 +1,52 @@
+﻿@model List<TP_AspNetCore_Formulaires_Filtres.Models.Product>
+
+@{
+    ViewData["Title"] = "Liste des produits";
+}
+
+<div class="container mt-4">
+    <h2>@ViewData["Title"]</h2>
+
+    @if (TempData["Message"] != null)
+    {
+        <div class="alert alert-success">@TempData["Message"]</div>
+    }
+
+    <p>
+        <a asp-action="Create" class="btn btn-primary">Ajouter un produit</a>
+        <a asp-controller="Auth" asp-action="Logout" class="btn btn-secondary">Déconnexion</a>
+    </p>
+
+    @if (Model.Any())
+    {
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Code</th>
+                    <th>Libellé</th>
+                    <th>Prix</th>
+                    <th>Livraison</th>
+                    <th>Options paiement</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var product in Model)
+                {
+                    <tr>
+                        <td>@product.Id</td>
+                        <td>@product.Code</td>
+                        <td>@product.Libelle</td>
+                        <td>@product.Prix.ToString("C")</td>
+                        <td>@(product.AvecLivraison ? "Oui" : "Non")</td>
+                        <td>@string.Join(", ", product.OptionsPaiement)</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>Aucun produit disponible.</p>
+    }
+</div>

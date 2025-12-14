@@ -1,0 +1,26 @@
+
+# Visual Studio
+.vs/
+**/*.suo
+**/*.user
+**/*.userosscache
+
+# Build
+bin/
+obj/
+bld/
+
+# Logs
+logs/
+*.log
+
+# Configs
+appsettings.Development.json
+appsettings.Production.json
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# VS Code
+.vscode/

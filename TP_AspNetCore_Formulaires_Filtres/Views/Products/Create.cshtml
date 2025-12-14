@@ -1,0 +1,77 @@
+﻿@model TP_AspNetCore_Formulaires_Filtres.Models.Product
+
+@{
+    ViewData["Title"] = "Ajouter un produit";
+}
+
+<div class="container mt-4">
+    <h2>@ViewData["Title"]</h2>
+
+    <form asp-action="Create" method="post" class="needs-validation" novalidate>
+        @Html.AntiForgeryToken()
+
+        <!-- Libellé -->
+        <div class="mb-3">
+            <label asp-for="Libelle" class="form-label">Libellé *</label>
+            <input asp-for="Libelle" class="form-control" required>
+            <span asp-validation-for="Libelle" class="text-danger"></span>
+        </div>
+
+        <!-- Code -->
+        <div class="mb-3">
+            <label asp-for="Code" class="form-label">Code *</label>
+            <input asp-for="Code" class="form-control" minlength="3" required>
+            <span asp-validation-for="Code" class="text-danger"></span>
+        </div>
+
+        <!-- Description -->
+        <div class="mb-3">
+            <label asp-for="Description" class="form-label">Description</label>
+            <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+        </div>
+
+        <!-- Prix -->
+        <div class="mb-3">
+            <label asp-for="Prix" class="form-label">Prix *</label>
+            <input asp-for="Prix" type="number" step="0.01" min="0.01" class="form-control" required>
+            <span asp-validation-for="Prix" class="text-danger"></span>
+        </div>
+
+        <!-- Avec livraison -->
+        <div class="mb-3">
+            <label class="form-label">Avec livraison *</label><br>
+            <input type="radio" asp-for="AvecLivraison" value="true" required> Oui
+            <input type="radio" asp-for="AvecLivraison" value="false"> Non
+            <span asp-validation-for="AvecLivraison" class="text-danger d-block"></span>
+        </div>
+
+        <!-- Options de paiement -->
+        <div class="mb-3">
+            <label class="form-label">Options de paiement</label><br>
+            <input type="checkbox" name="optionsPaiement" value="Espèce"> Espèce
+            <input type="checkbox" name="optionsPaiement" value="Chèque"> Chèque
+            <input type="checkbox" name="optionsPaiement" value="Virement"> Virement
+        </div>
+
+        <button type="submit" class="btn btn-primary">Ajouter</button>
+        <a asp-action="Index" class="btn btn-secondary">Annuler</a>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        (function () {
+            'use strict'
+            var forms = document.querySelectorAll('.needs-validation')
+            Array.from(forms).forEach(function (form) {
+                form.addEventListener('submit', function (event) {
+                    if (!form.checkValidity()) {
+                        event.preventDefault()
+                        event.stopPropagation()
+                    }
+                    form.classList.add('was-validated')
+                }, false)
+            })
+        })()
+    </script>
+}
